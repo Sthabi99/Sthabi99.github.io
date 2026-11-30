@@ -1,2 +1,27 @@
 .technology-section{padding-block:60px 0}.technology-intro{color:var(--muted)}.technology-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.technology-grid article{border-top:2px solid #b6cfcc;padding-top:18px}.technology-grid h3{font-size:1.03rem}.technology-grid p{font-size:.84rem;color:var(--muted)}.featured{background:#432b62;border:2px solid #ddba70;box-shadow:0 10px 35px #432b6210}.featured .eyebrow{color:#ffe2a0}.featured .feature-summary{color:#f1d5ff}.featured .tags span{border-color:#9b80b7}.featured .architecture{background:#36214e;border-color:#9a7dae}.featured .system-node{background:#4d3468;border-color:#997aab}.featured .system-node>span{color:#ffe2a0}.featured .system-node p,.featured .architecture .note-label{color:#ebdef1}.featured .connector{color:#ffe2a0}.featured .light{background:#ffe2a0;color:#432b62}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:720px){.technology-grid{grid-template-columns:1fr}.technology-section{padding-top:36px}.project-grid{grid-template-columns:1fr}.nav-wrap{justify-content:center}nav{gap:18px;flex-wrap:wrap;justify-content:center}}
 .projects-summary{margin:12px 0 0;color:var(--muted);font-size:.9rem}.featured+.project-grid{margin-top:36px}
+
+.inventory-showcase {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:28px;
+  margin-block:28px;
+}
+.inventory-showcase p, .inventory-showcase figcaption {
+  color:var(--muted);
+  font-size:.87rem;
+}
+.inventory-showcase .stack { margin-bottom:0 }
+.inventory-showcase figure { margin:0; min-width:0 }
+.inventory-showcase img {
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+.inventory-showcase figcaption { margin-top:8px; font-size:.75rem }
+@media(max-width:720px) {
+  .inventory-showcase { grid-template-columns:1fr; gap:16px }
+}
